@@ -10,12 +10,12 @@ I build research-led trading tools and financial market infrastructure, combinin
 |---|---|
 | [Gold quantitative research](https://github.com/nashit-bit/gold-quantitative-research) | Reproducible forensic backtest audit, return concentration, drawdown and moving-block Monte Carlo |
 | [IBKR systematic trading infrastructure](https://github.com/nashit-bit/ibkr-systematic-trading-infrastructure) | Research-to-execution architecture, portfolio decisions, IBKR integration and reconciliation — anonymised client project |
-| MT5 execution & risk management | Multi-account order lifecycle, position sizing, Python/FastAPI, Supabase, MQL5 and Telegram |
+| [MT5 execution & risk management](https://github.com/nashit-bit/mt5-execution-risk-infrastructure) | Multi-account order lifecycle, position sizing, Python/FastAPI, Supabase, MQL5 and Telegram |
 | TradingView Opportunity Engine | Multi-timeframe market structure and opportunity qualification — ongoing testing |
 | MarketSquire | Multiple API integrations, LLM-assisted market intelligence, fundamentals, economic events and Telegram delivery — ongoing development |
 | TradeSquire | Technical and fundamental analysis, smart insights and conditional trade scanning — development paused |
 
-The Gold research repository is a reproducible audit. The IBKR case study documents an anonymised system with architecture diagrams, a runnable synthetic recovery demonstration and regression tests. Private production systems and client-owned code remain confidential.
+The Gold research repository is a reproducible audit. The IBKR case study documents an anonymised system with architecture diagrams, a runnable synthetic recovery demonstration and regression tests. The MT5 case study documents account-level risk, broker execution, REST integration and Telegram controls, with three architecture diagrams and an offline Python execution model. Private production systems and client-owned code remain confidential.
 
 ## Technical focus
 
