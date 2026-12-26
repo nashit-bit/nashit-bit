@@ -26,6 +26,6 @@ The Gold research repository is a reproducible audit. The IBKR case study docume
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/nashitvalor/) · [Email](mailto:nashit@cryptobrat.net) · Delhi, India
+[Portfolio](https://tradesquire.ai) · [LinkedIn](https://www.linkedin.com/in/nashitvalor/) · [Email](mailto:nashit@cryptobrat.net) · Delhi, India
 
 Research, system design and development work. No performance guarantees or trading recommendations.
